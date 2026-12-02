@@ -4,3 +4,4 @@ gitの練習を始めていきます。
 ・git commit
 ・git commit -v
 ・git rm
+・git status
